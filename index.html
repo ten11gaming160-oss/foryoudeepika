@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Deepika ❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      height:100vh;
+      overflow:hidden;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(-45deg,#ff4d6d,#ff758f,#ffb3c6,#ffd6e0);
+      background-size:400% 400%;
+      animation:bgMove 12s ease infinite;
+      color:white;
+      text-align:center;
+      position:relative;
+    }
+
+    @keyframes bgMove{
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+
+    .container{
+      width:90%;
+      max-width:550px;
+      padding:25px;
+      position:relative;
+      z-index:2;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.12);
+      border:1px solid rgba(255,255,255,0.25);
+      backdrop-filter:blur(15px);
+      border-radius:30px;
+      padding:30px 25px;
+      box-shadow:0 8px 30px rgba(0,0,0,0.15);
+      min-height:260px;
+      display:none;
+      animation:fade 0.6s ease;
+    }
+
+    .card.active{
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+    }
+
+    @keyframes fade{
+      from{
+        opacity:0;
+        transform:translateY(20px) scale(0.98);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+      }
+    }
+
+    h1{
+      font-size:1.9rem;
+      margin-bottom:15px;
+    }
+
+    p{
+      font-size:1rem;
+      line-height:1.8;
+      white-space:pre-line;
+    }
+
+    .btn{
+      margin-top:28px;
+      padding:12px 28px;
+      border:none;
+      border-radius:999px;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+      font-weight:600;
+    }
+
+    .next-btn{
+      background:white;
+      color:#ff4d6d;
+    }
+
+    .next-btn:hover{
+      transform:scale(1.08);
+    }
+
+    .yes-btn{
+      background:#00e676;
+      color:#111;
+      margin-right:12px;
+    }
+
+    .no-btn{
+      background:#ff1744;
+      color:white;
+      position:absolute;
+    }
+
+    .button-box{
+      position:relative;
+      width:100%;
+      height:90px;
+      margin-top:25px;
+    }
+
+    .heart{
+      position:absolute;
+      bottom:-30px;
+      color:rgba(255,255,255,0.8);
+      animation:floatUp linear forwards;
+      pointer-events:none;
+    }
+
+    @keyframes floatUp{
+      0%{
+        transform:translateY(0) scale(0.8);
+        opacity:1;
+      }
+      100%{
+        transform:translateY(-110vh) scale(1.6);
+        opacity:0;
+      }
+    }
+
+    .music-btn{
+      position:fixed;
+      top:18px;
+      right:18px;
+      z-index:10;
+      border:none;
+      border-radius:999px;
+      background:rgba(255,255,255,0.18);
+      backdrop-filter:blur(10px);
+      color:white;
+      padding:10px 16px;
+      cursor:pointer;
+      font-size:0.95rem;
+    }
+
+    @media(max-width:480px){
+      h1{
+        font-size:1.5rem;
+      }
+
+      p{
+        font-size:0.95rem;
+      }
+
+      .card{
+        padding:25px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="music-btn" onclick="toggleMusic()">🎵 Music</button>
+
+  <!-- Replace song.mp3 with your own file name -->
+  <audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+
+    <div class="card active" id="page1">
+      <h1>This for you DEEPiKA please read it till end😭🙏🏻</h1>
+      <button class="btn next-btn" onclick="nextPage(2)">Next ❤️</button>
+    </div>
+
+    <div class="card" id="page2">
+      <p>I dont know how to say this 
+Maybe ye tumhe thoda random ya unexpected lage nd thats okie but i juss wanted to be real with u</p>
+      <button class="btn next-btn" onclick="nextPage(3)">Next ❤️</button>
+    </div>
+
+    <div class="card" id="page3">
+      <p>Nd ur expressions Goddd They’re way too cuteeee🫠 
+Vo jo wallpaper nd whenevr u post a story or any post m literally unhe pure din bhar dekhta rehta hun😭</p>
+      <button class="btn next-btn" onclick="nextPage(4)">Next ❤️</button>
+    </div>
+
+    <div class="card" id="page4">
+      <p>Tumhari smile, tumhari aankhein nd tumhare jo expressions  
+
+I know am not perfect but i can change myself only for u if u want to</p>
+      <button class="btn next-btn" onclick="nextPage(5)">Next ❤️</button>
+    </div>
+
+    <div class="card" id="page5">
+      <p>I genuinely like you, i really want you, u da best idk ye kab kaise hua 
+
+I juss wanted u to know how I feel</p>
+      <button class="btn next-btn" onclick="nextPage(6)">Next ❤️</button>
+    </div>
+
+    <div class="card" id="page6">
+      <p>Nd u know all those reposts nd all those notes? They were about you 🫣
+
+Ik ki tumhara pyaar par se bharosa uth chuka but plzz</p>
+      <button class="btn next-btn" onclick="nextPage(7)">Next ❤️</button>
+    </div>
+
+    <div class="card" id="page7">
+      <p>If u think i deserve it so please at least give me one chance  
+Juss one, i promise I won’t disappoint u 
+
+So whatever your decision is ill respect it completely</p>
+      <button class="btn next-btn" onclick="nextPage(8)">Next ❤️</button>
+    </div>
+
+    <div class="card" id="page8">
+      <p>Ye mujhe confess karna hi pada kyuki meri life me pahle hi bohot regrets h or ab m or regrets nahi jhel skta</p>
+      <button class="btn next-btn" onclick="nextPage(9)">Next ❤️</button>
+    </div>
+
+    <div class="card" id="page9">
+      <h1>So Will you be my Malkin Jii?😭👑🫠</h1>
+
+      <div class="button-box">
+        <button class="btn yes-btn" onclick="yesClicked()">Yes 💖</button>
+        <button class="btn no-btn" id="noBtn">No 😭</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function nextPage(page){
+      document.querySelectorAll('.card').forEach(card=>{
+        card.classList.remove('active');
+      });
+
+      document.getElementById('page'+page).classList.add('active');
+
+      const music = document.getElementById('bgMusic');
+      if(music.paused){
+        music.play().catch(()=>{});
+      }
+    }
+
+    function toggleMusic(){
+      const music = document.getElementById('bgMusic');
+      if(music.paused){
+        music.play();
+      }else{
+        music.pause();
+      }
+    }
+
+    function yesClicked(){
+      alert("YAYYYYY 😭❤️ I promise I'll make you smile everyday 💖");
+    }
+
+    const noBtn = document.getElementById("noBtn");
+
+    noBtn.addEventListener("click", moveNoButton);
+    noBtn.addEventListener("mouseover", moveNoButton);
+
+    function moveNoButton(){
+      const box = document.querySelector(".button-box");
+
+      const maxX = box.clientWidth - noBtn.offsetWidth;
+      const maxY = box.clientHeight - noBtn.offsetHeight;
+
+      const randomX = Math.random() * maxX;
+      const randomY = Math.random() * maxY;
+
+      noBtn.style.left = randomX + "px";
+      noBtn.style.top = randomY + "px";
+    }
+
+    function createHeart(){
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = ["❤️","💖","💕","💘"][Math.floor(Math.random()*4)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (Math.random()*18 + 14) + "px";
+      heart.style.animationDuration = (Math.random()*3 + 4) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(()=>{
+        heart.remove();
+      },7000);
+    }
+
+    setInterval(createHeart, 350);
+  </script>
+
+</body>
+</html>
